@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <title>เกมจับหาคำศัพท์</title>
+
+  <!-- ฟอนต์ Sarabun -->
+  <link href="https://fonts.googleapis.com/css2?family=Sarabun:wght@400;700&display=swap" rel="stylesheet">
+  
+  <!-- ลิงก์ CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>🔎 เกมหาคำศัพท์</h1>
+  <div id="info">
+    ⏱️ เวลา: <span id="timer">120</span> วินาที |
+    💯 คะแนน: <span id="score">0</span>
+  </div>
+
+  <div id="controls">
+    <select id="difficulty">
+      <option value="easy">ง่าย (5 คำ)/50 คะแนน</option>
+      <option value="medium">ปานกลาง (8 คำ)/80 คะแนน</option>
+      <option value="hard" selected>ยาก (10 คำ)/100 คะแนน</option>
+    </select>
+    <button id="start-btn">▶️ เริ่มเกม</button>
+    <button id="stop-btn" disabled>⏹️ หยุดเกม</button>
+  </div>
+
+  <table id="grid"></table>
+
+  <div id="word-list">📚 คำศัพท์ที่ต้องหา:</div>
+  <div id="words"></div>
+
+  <p>👉 ลากเมาส์ผ่านคำในแนวนอนหรือแนวตั้ง หรือลากย้อนกลับได้<br>สามารถเลือกระดับความยากได้<br>หากกดหยุด แล้วกดเริ่ม จะเท่ากับเริ่มเกมใหม่</p>
+
+  <audio id="win-sound" src="https://cdn.pixabay.com/download/audio/2022/08/04/audio_370be3aa4d.mp3" preload="auto"></audio>
+
+  <!-- ลิงก์ JavaScript -->
+  <script src="script.js"></script>
+</body>
+</html>
